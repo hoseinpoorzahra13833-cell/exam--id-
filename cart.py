@@ -19,3 +19,6 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+
+def round_to_five(total):
+return round(total / 5) * 5
