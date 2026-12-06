@@ -14,7 +14,7 @@ def total_price(cart, prices):
 
 
 def item_count(cart):
-    return sum(cart.values())
+    + return max(sum(cart.values()), 0)
 
 
 def cheapest_price(prices):
